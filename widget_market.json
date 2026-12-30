@@ -1,50 +1,50 @@
 {
- "at": "2026-12-29T21:45:40Z",
- "day": "2026-12-29",
+ "at": "2026-12-30T21:53:44Z",
+ "day": "2026-12-30",
  "window": 252,
  "indices": [
   {
    "name": "日経平均",
    "step": 5.0,
-   "close": 60755.81,
+   "close": 61060.46,
    "high": 72366.34,
    "highday": "2026-06-25",
-   "dd": -16.04,
+   "dd": -15.62,
    "newhigh": false,
    "stage": 3
   },
   {
    "name": "S&P500",
    "step": 5.0,
-   "close": 7393.4,
+   "close": 7331.44,
    "high": 7818.93,
    "highday": "2026-10-06",
-   "dd": -5.44,
+   "dd": -6.23,
    "newhigh": false,
    "stage": 1
   },
   {
    "name": "NASDAQ",
    "step": 5.0,
-   "close": 24936.33,
+   "close": 24729.82,
    "high": 27599.79,
    "highday": "2026-10-06",
-   "dd": -9.65,
+   "dd": -10.4,
    "newhigh": false,
-   "stage": 1
+   "stage": 2
   },
   {
    "name": "SOX",
    "step": 7.5,
-   "close": 9634.8,
+   "close": 9491.35,
    "high": 14634.72,
    "highday": "2026-06-22",
-   "dd": -34.16,
+   "dd": -35.14,
    "newhigh": false,
    "stage": 4
   }
  ],
- "us10y": 5.07,
- "vix": 15.6,
- "usdjpy": 162.74
+ "us10y": 5.06,
+ "vix": 16.8,
+ "usdjpy": 162.4
 }
